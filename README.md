@@ -20,5 +20,5 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-parth--korgaonkar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/parth-korgaonkar)
 [![Gmail](https://img.shields.io/badge/Gmail-parth.korgaonkar07-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:parth.korgaonkar07@gmail.com)
-</div>
 [![CodeChef](https://img.shields.io/badge/CodeChef-glam__flies__39-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/glam_flies_39)
+</div>
